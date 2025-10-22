@@ -1,0 +1,38 @@
+properties: {}
+layers:
+- name: static
+  map: map.yaml
+  color: [0.4, 0.4, 0.4, 1]
+models:
+- name: serp1
+  model: ../../flatland_models/serp1_namespaced.model.yaml
+  namespace: ''
+  pose: [13.33, 14.68, 0.0]
+- name: serp2
+  model: ../../flatland_models/serp2_namespaced.model.yaml
+  namespace: ''
+  pose: [10.53, 17.47, 0.0]
+- name: serp3
+  model: ../../flatland_models/serp3_namespaced.model.yaml
+  namespace: ''
+  pose: [27.32, 7.68, 0.0]
+- name: serp4
+  model: ../../flatland_models/serp4_namespaced.model.yaml
+  namespace: ''
+  pose: [10.53, 20.27, 0.0]
+- name: serp5
+  model: ../../flatland_models/serp5_namespaced.model.yaml
+  namespace: ''
+  pose: [28.73, 14.68, 0.0]
+- name: serp6
+  model: ../../flatland_models/serp6_namespaced.model.yaml
+  namespace: ''
+  pose: [6.33, 14.68, 0.0]
+- name: serp7
+  model: ../../flatland_models/serp7_namespaced.model.yaml
+  namespace: ''
+  pose: [14.73, 13.28, 0.0]
+- name: serp8
+  model: ../../flatland_models/serp8_namespaced.model.yaml
+  namespace: ''
+  pose: [4.93, 4.88, 0.0]

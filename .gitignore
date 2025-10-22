@@ -1,0 +1,8 @@
+build
+install
+log
+.vscode
+src/others
+notes
+__pycache__/
+tesi/

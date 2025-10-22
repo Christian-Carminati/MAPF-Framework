@@ -1,0 +1,14 @@
+properties: {}
+layers:
+- name: static
+  map: map.yaml
+  color: [0.4, 0.4, 0.4, 1]
+models:
+- name: serp1
+  model: ../../flatland_models/serp1_namespaced.model.yaml
+  namespace: ''
+  pose: [6.28, 3.73, 0.0]
+- name: serp2
+  model: ../../flatland_models/serp2_namespaced.model.yaml
+  namespace: ''
+  pose: [11.28, 11.23, 0.0]

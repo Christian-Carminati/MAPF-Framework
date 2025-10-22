@@ -1,0 +1,74 @@
+[
+  {
+    "start_px": 783,
+    "start_py": 406,
+    "goal_px": 609,
+    "goal_py": 841
+  },
+  {
+    "start_px": 406,
+    "start_py": 377,
+    "goal_px": 348,
+    "goal_py": 638
+  },
+  {
+    "start_px": 696,
+    "start_py": 58,
+    "goal_px": 783,
+    "goal_py": 29
+  },
+  {
+    "start_px": 174,
+    "start_py": 29,
+    "goal_px": 667,
+    "goal_py": 348
+  },
+  {
+    "start_px": 667,
+    "start_py": 232,
+    "goal_px": 667,
+    "goal_py": 290
+  },
+  {
+    "start_px": 812,
+    "start_py": 464,
+    "goal_px": 406,
+    "goal_py": 464
+  },
+  {
+    "start_px": 464,
+    "start_py": 841,
+    "goal_px": 406,
+    "goal_py": 696
+  },
+  {
+    "start_px": 232,
+    "start_py": 841,
+    "goal_px": 841,
+    "goal_py": 870
+  },
+  {
+    "start_px": 116,
+    "start_py": 870,
+    "goal_px": 464,
+    "goal_py": 609
+  },
+  {
+    "start_px": 319,
+    "start_py": 551,
+    "goal_px": 406,
+    "goal_py": 145
+  },
+  {
+    "start_px": 377,
+    "start_py": 638,
+    "goal_px": 783,
+    "goal_py": 348
+  },
+  {
+    "start_px": 290,
+    "start_py": 116,
+    "goal_px": 319,
+    "goal_py": 464
+  }
+]

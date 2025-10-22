@@ -1,0 +1,119 @@
+{
+  "mission_info": {
+    "mission_id": "mission_1_1759318875",
+    "algorithm": "pp",
+    "scenario_type": "converted",
+    "num_robots": 10,
+    "num_nodes": 417,
+    "timestamp": 1759318875.878002
+  },
+  "planning_metrics": {
+    "planning_time": 0.04098868370056152,
+    "planning_success": true,
+    "nodes_expanded": 6311,
+    "conflicts_resolved": 0,
+    "makespan_planned": 44,
+    "sum_of_costs_planned": 167,
+    "total_wait_actions_planned": 6
+  },
+  "execution_metrics": {
+    "mission_duration": 279.97642040252686,
+    "makespan_actual": 279.9751310348511,
+    "robots_reached_goal": 10,
+    "mission_success_rate": 1.0
+  },
+  "machine_metrics": {
+    "christian-MS-7A38": {
+      "machine_id": "christian-MS-7A38",
+      "cpu_usage_avg": 80.91323435523242,
+      "cpu_usage_max": 94.4,
+      "memory_usage_avg": 79.89343795038121,
+      "memory_usage_max": 80.09375,
+      "active_robots": [
+        "robot1",
+        "robot2",
+        "robot3",
+        "robot4",
+        "robot5",
+        "robot6",
+        "robot7",
+        "robot8",
+        "robot9",
+        "robot10"
+      ],
+      "num_robots": 10
+    }
+  },
+  "robot_metrics": {
+    "robot1": {
+      "planned_path_length": 44,
+      "goal_reached": true,
+      "execution_time": 279.9751310348511,
+      "avg_velocity": 0.3865824922623806,
+      "total_distance": 108.21312225763121
+    },
+    "robot2": {
+      "planned_path_length": 3,
+      "goal_reached": true,
+      "execution_time": 12.899188041687012,
+      "avg_velocity": 0.3555525280500862,
+      "total_distance": 4.567615695552026
+    },
+    "robot3": {
+      "planned_path_length": 3,
+      "goal_reached": true,
+      "execution_time": 17.015515327453613,
+      "avg_velocity": 0.30042141589268506,
+      "total_distance": 5.096005663174705
+    },
+    "robot4": {
+      "planned_path_length": 10,
+      "goal_reached": true,
+      "execution_time": 65.32292556762695,
+      "avg_velocity": 0.3837706039582754,
+      "total_distance": 25.048804026467288
+    },
+    "robot5": {
+      "planned_path_length": 3,
+      "goal_reached": true,
+      "execution_time": 14.035197019577026,
+      "avg_velocity": 0.3525445913056309,
+      "total_distance": 4.9294704927727615
+    },
+    "robot6": {
+      "planned_path_length": 10,
+      "goal_reached": true,
+      "execution_time": 59.44985103607178,
+      "avg_velocity": 0.38578970421351433,
+      "total_distance": 22.914825961126247
+    },
+    "robot7": {
+      "planned_path_length": 41,
+      "goal_reached": true,
+      "execution_time": 256.9229817390442,
+      "avg_velocity": 0.3826484202018984,
+      "total_distance": 98.29102345324951
+    },
+    "robot8": {
+      "planned_path_length": 37,
+      "goal_reached": true,
+      "execution_time": 231.48328733444214,
+      "avg_velocity": 0.3994422604932588,
+      "total_distance": 92.44317426775713
+    },
+    "robot9": {
+      "planned_path_length": 10,
+      "goal_reached": true,
+      "execution_time": 59.496413230895996,
+      "avg_velocity": 0.40794206637550706,
+      "total_distance": 24.249608795250793
+    },
+    "robot10": {
+      "planned_path_length": 6,
+      "goal_reached": true,
+      "execution_time": 32.02578353881836,
+      "avg_velocity": 0.39656094047417223,
+      "total_distance": 12.679296766971786
+    }
+  }
+}

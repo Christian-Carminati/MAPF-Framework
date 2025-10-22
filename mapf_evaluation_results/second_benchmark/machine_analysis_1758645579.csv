@@ -1,0 +1,13 @@
+algorithm,scenario,run_id,machine_id,cpu_avg,cpu_max,memory_avg,memory_max,num_robots,active_robots
+cbs,converted,0,christian-MS-7A38,76.5885094294641,90.4,76.74061824052409,76.79296875,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+cbs,converted,1,christian-MS-7A38,59.26889106352669,83.5,75.52252994590289,75.578125,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,1,christian-MS-7A38,77.14019445162361,88.4,74.75995873208252,74.8359375,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+cbs,converted,0,christian-MS-7A38,59.757476081613426,85.0,76.27082180190818,76.40234375,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,0,christian-MS-7A38,41.62056719233111,53.4,74.94018640538803,75.0,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+cbs,converted,0,christian-MS-7A38,38.74899077374408,57.9,74.59005006198994,74.6796875,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+cbs,converted,1,christian-MS-7A38,79.44027836293546,89.9,75.54447478217523,75.60546875,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+cbs,converted,1,christian-MS-7A38,40.800468667366054,55.5,74.90003275553612,74.92578125,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,0,christian-MS-7A38,77.57413259362417,87.8,75.53371423192655,75.65625,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,0,christian-MS-7A38,60.60307334100922,76.8,74.78628485766922,74.98046875,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,1,christian-MS-7A38,60.29745322980581,76.7,75.38142609107429,75.53515625,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"
+pp,converted,1,christian-MS-7A38,42.647416084943636,56.6,75.73388230157559,75.8828125,8,"['robot1', 'robot2', 'robot3', 'robot4', 'robot5', 'robot6', 'robot7', 'robot8']"

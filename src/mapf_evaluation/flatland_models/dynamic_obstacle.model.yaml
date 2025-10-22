@@ -1,0 +1,21 @@
+# Modello per ostacoli dinamici in Flatland
+bodies:
+  - name: obstacle_body
+    pose: [0, 0, 0]
+    type: dynamic
+    color: [1.0, 0.2, 0.2, 0.8]  # Rosso semi-trasparente
+    footprints:
+      - type: circle
+        radius: 0.25
+        layers: ["static"]
+        density: 1.0
+
+plugins:
+  # Plugin per movimento differenziale
+  - type: DiffDrive
+    name: obstacle_drive
+    body: obstacle_body
+    # odom_frame_id: odom
+    twist_sub: cmd_vel
+
+    odom_frame_id: odom  # Questo diventerà {nome_ostacolo}/base_footprint

@@ -1,0 +1,14 @@
+[
+  {
+    "start_px": 100,
+    "start_py": 200,
+    "goal_px": 100,
+    "goal_py": 150
+  },
+  {
+    "start_px": 200,
+    "start_py": 50,
+    "goal_px": 50,
+    "goal_py": 200
+  }
+]

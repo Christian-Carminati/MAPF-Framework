@@ -1,0 +1,26 @@
+[
+  {
+    "start_px": 168,
+    "start_py": 168,
+    "goal_px": 252,
+    "goal_py": 168
+  },
+  {
+    "start_px": 336,
+    "start_py": 168,
+    "goal_px": 168,
+    "goal_py": 294
+  },
+  {
+    "start_px": 336,
+    "start_py": 420,
+    "goal_px": 294,
+    "goal_py": 378
+  },
+  {
+    "start_px": 42,
+    "start_py": 126,
+    "goal_px": 126,
+    "goal_py": 420
+  }
+]
